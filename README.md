@@ -419,4 +419,5 @@ If you use this code, please cite our [preprint](https://www.biorxiv.org/content
 - OpenSim: https://opensim.stanford.edu/
 
    Seth, A., Hicks, J.L., Uchida, T.K., Habib, A., Dembia, C.L., et al. (2018) OpenSim: Simulating musculoskeletal dynamics and neuromuscular control to study human and animal movement. PLOS Computational Biology 14(7): e1006223. https://doi.org/10.1371/journal.pcbi.1006223
+- [Digital Competence Centre (DCC)](https://www.tudelft.nl/digital-competence-centre), Delft University of Technology, for upgrading the legacy Deformetrica code to be compatible with newer versions of Python and refactoring the MSK-Morph code to use the upgraded Deformetrica code.
 - VTK: https://vtk.org/
